@@ -1,0 +1,38 @@
+.ticket-card {
+  background-color: white;
+  border-radius: 12px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: transform 0.2s;
+}
+
+.ticket-card:hover {
+  transform: scale(1.05);
+}
+
+.ticket-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.ticket-card .buttons {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 10px;
+}
+
+.ticket-card button {
+  padding: 8px 12px;
+  background-color: #004aad;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.ticket-card button:hover {
+  background-color: #003080;
+}
